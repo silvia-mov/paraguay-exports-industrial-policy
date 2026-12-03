@@ -33,21 +33,21 @@
 </script>
 <style>
 :root {
-  --bg: #fdfaf3; --panel: #ffffff; --text: #1d1a1c; --text2: #5c5459; --line: #e9e1d3; --grid: #ece6dc;
-  --s1: #5e8f88; --s1d: #3f6b65; --s2: #e6dae7; --s3: #774d78; --s4: #8db2ac; --muted: #d8cfc0;
-  --accent: #3f6b65; --link: #3f6b65; --btn: #679891; --btntext: #08261f; --hero1: #b7d0cc; --hero2: #e6dae7; --code: #f7f1e6;
+  --bg: #fcf9f9; --panel: #ffffff; --text: #3a3536; --text2: #615a5b; --line: #e8dfe0; --grid: #efe7e8;
+  --s1: #3c6e71; --s1d: #a4546b; --s2: #f2dde1; --s3: #284b63; --s4: #d8a7b1; --muted: #c9bfc1;
+  --accent: #a4546b; --link: #a4546b; --btn: #284b63; --btntext: #ffffff; --hero1: #f6f1f1; --hero2: #efe7e8; --code: #efe7e8;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #161314; --panel: #201b1d; --text: #f5eef1; --text2: #bfb3b8; --line: #3a2f33; --grid: #2c2427;
-    --s1: #5e8f88; --s1d: #8db2ac; --s2: #4a3a4d; --s3: #af8eb1; --s4: #b7d0cc; --muted: #4a4044;
-    --accent: #8db2ac; --link: #8db2ac; --btn: #679891; --btntext: #08261f; --hero1: #24403c; --hero2: #3a2a3b; --code: #2a2225;
+    --bg: #1d1a1b; --panel: #282425; --text: #f6f1f1; --text2: #bdb4b5; --line: #3d3738; --grid: #332e2f;
+    --s1: #5e9497; --s1d: #e0a3b0; --s2: #4a3a3e; --s3: #9bb4c9; --s4: #8c8486; --muted: #4a4445;
+    --accent: #e0a3b0; --link: #e0a3b0; --btn: #5e9497; --btntext: #1d1a1b; --hero1: #252122; --hero2: #2d2829; --code: #332e2f;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #161314; --panel: #201b1d; --text: #f5eef1; --text2: #bfb3b8; --line: #3a2f33; --grid: #2c2427;
-  --s1: #5e8f88; --s1d: #8db2ac; --s2: #4a3a4d; --s3: #af8eb1; --s4: #b7d0cc; --muted: #4a4044;
-  --accent: #8db2ac; --link: #8db2ac; --btn: #679891; --btntext: #08261f; --hero1: #24403c; --hero2: #3a2a3b; --code: #2a2225;
+  --bg: #1d1a1b; --panel: #282425; --text: #f6f1f1; --text2: #bdb4b5; --line: #3d3738; --grid: #332e2f;
+  --s1: #5e9497; --s1d: #e0a3b0; --s2: #4a3a3e; --s3: #9bb4c9; --s4: #8c8486; --muted: #4a4445;
+  --accent: #e0a3b0; --link: #e0a3b0; --btn: #5e9497; --btntext: #1d1a1b; --hero1: #252122; --hero2: #2d2829; --code: #332e2f;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
@@ -123,12 +123,12 @@ footer { margin-top: 56px; padding: 28px 0 48px; border-top: 1px solid var(--lin
   .tw { overflow: visible; }
 }
 .contador[hidden] { display: none; }
-.contador { display: inline-block; margin: 12px 0 0; padding: 4px 12px; border-radius: 99px; background: var(--tag, #e6dae7); color: var(--tagtext, #4f3050); font-size: 13px; }
+.contador { display: inline-block; margin: 12px 0 0; padding: 4px 12px; border-radius: 99px; background: var(--tag, #efe7e8); color: var(--tagtext, #284b63); font-size: 13px; }
 .comentar { margin: 40px auto 0; max-width: 960px; padding: 0 16px; }
-.comentar .caja { border: 1.5px dashed #8db2ac; border-radius: 12px; padding: 18px 20px; }
+.comentar .caja { border: 1.5px dashed #d8a7b1; border-radius: 12px; padding: 18px 20px; }
 .comentar h2 { margin: 0 0 8px; }
 .comentar p { margin: 0 0 14px; }
-.comentar a.boton { display: inline-block; padding: 9px 16px; border-radius: 8px; background: #5e8f88; color: #08261f; font-weight: 600; text-decoration: none; }
+.comentar a.boton { display: inline-block; padding: 9px 16px; border-radius: 8px; background: #3c6e71; color: #fcf9f9; font-weight: 600; text-decoration: none; }
 @media print { .comentar { display: none !important; } }
 .aviso-top { background: var(--panel); border-bottom: 1px solid var(--line); color: var(--text2); font-size: 13.5px; text-align: center; padding: 7px 16px; }
 
@@ -138,7 +138,7 @@ h1, h2, h3, .kpi .v, .disp .v, .muestra .v { font-family: "Public Sans", system-
 /* Párrafos justificados, con separación en sílabas */
 p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 /* Revisión de diseño: contraste de botones, tamaño de toque y letra mínima */
-.boton { background: #679891 !important; }
+.boton { background: #3a3536 !important; }
 .todo, .flujo p { margin-left: auto; margin-right: auto; }
 small { font-size: max(12px, .75em); }
 @media (max-width: 700px) {
@@ -153,16 +153,16 @@ small { font-size: max(12px, .75em); }
 .kpi.anillo-kpi::before, .kpi.anillo-kpi::after { display: none !important; }
 .anillo { position: relative; width: 136px; height: 136px; display: grid; place-items: center; flex: 0 0 auto; }
 .anillo::before { content: ""; position: absolute; inset: 0; border-radius: 50%;
-  background: conic-gradient(var(--anillo-color, #774d78) calc(var(--p, 0) * 1%), var(--anillo-pista, rgba(119,77,120,.16)) 0);
+  background: conic-gradient(var(--anillo-color, #3c6e71) calc(var(--p, 0) * 1%), var(--anillo-pista, rgba(60,110,113,.16)) 0);
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 12px), #000 calc(100% - 11px));
           mask: radial-gradient(farthest-side, transparent calc(100% - 12px), #000 calc(100% - 11px)); }
-.anillo.linea::before { background: var(--anillo-linea, rgba(119,77,120,.35));
+.anillo.linea::before { background: var(--anillo-linea, rgba(60,110,113,.35));
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
           mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px)); }
 .anillo .v { position: relative; margin: 0 !important; line-height: 1.05 !important; padding: 0 16px; }
 .kpi.anillo-kpi .l { margin-top: 10px; max-width: 220px; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .anillo { --anillo-color: #c9a6cb; --anillo-pista: rgba(201,166,203,.18); --anillo-linea: rgba(201,166,203,.45); } }
-:root[data-theme="dark"] .anillo { --anillo-color: #c9a6cb; --anillo-pista: rgba(201,166,203,.18); --anillo-linea: rgba(201,166,203,.45); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .anillo { --anillo-color: #e0a3b0; --anillo-pista: rgba(224,163,176,.18); --anillo-linea: rgba(224,163,176,.45); } }
+:root[data-theme="dark"] .anillo { --anillo-color: #e0a3b0; --anillo-pista: rgba(224,163,176,.18); --anillo-linea: rgba(224,163,176,.45); }
 @media print { .anillo::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
 </style>
 <script>(function(){try{var x=localStorage.getItem("tema");if(x==="light"||x==="dark")document.documentElement.setAttribute("data-theme",x);}catch(e){}})();</script>
@@ -381,7 +381,7 @@ small { font-size: max(12px, .75em); }
   <div class="wrap">
     Trabajo Final de Grado en Economía. Código abierto en <a href="https://github.com/silvia-mov/paraguay-exports-industrial-policy">GitHub</a>. Más proyectos en <a href="https://silvia-mov.github.io/">silvia-mov.github.io</a>.
     <p id="contador" class="contador" hidden></p>
-    <p class="banderas"><a href="https://info.flagcounter.com/vWly" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="https://s05.flagcounter.com/count2/vWly/bg_161314/txt_F5EEF1/border_3A2F33/columns_3/maxflags_15/viewers_0/labels_1/pageviews_1/flags_0/percent_0/"><img src="https://s05.flagcounter.com/count2/vWly/bg_FDFAF3/txt_1D1A1C/border_E9E1D3/columns_3/maxflags_15/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Visitas por país (Flag Counter)" loading="lazy" style="max-width:100%;height:auto;border:0"></picture></a></p>
+    <p class="banderas"><a href="https://info.flagcounter.com/vWly" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="https://s05.flagcounter.com/count2/vWly/bg_161314/txt_F5EEF1/border_3A2F33/columns_3/maxflags_15/viewers_0/labels_1/pageviews_1/flags_0/percent_0/"><img src="https://s05.flagcounter.com/count2/vWly/bg_FCF9F9/txt_3A3536/border_E8DFE0/columns_3/maxflags_15/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Visitas por país (Flag Counter)" loading="lazy" style="max-width:100%;height:auto;border:0"></picture></a></p>
   </div>
 </footer>
 

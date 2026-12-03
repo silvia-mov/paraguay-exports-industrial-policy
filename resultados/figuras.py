@@ -11,7 +11,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-import tipografia  # noqa: E402,F401  (Fraunces + Source Sans 3)
+import tipografia  # noqa: E402,F401  (Public Sans)
 
 plt.rcParams["axes.facecolor"] = "none"  # el panel toma el fondo de la figura
 import matplotlib.ticker
@@ -24,12 +24,12 @@ IMG.mkdir(parents=True, exist_ok=True)
 
 # Fondo propio (no transparente): GitHub elige la versión clara u oscura según la computadora,
 # no según el tema de GitHub, y con fondo transparente las letras pueden quedar ilegibles.
-FONDO = {"light": "#ffffff", "dark": "#0d1117"}
+FONDO = {"light": "#ffffff", "dark": "#282425"}
 TEMAS = {
-    "light": dict(texto="#0b0b0b", texto2="#52514e", grilla="#e4e3df", eje="#c3c2b7",
-                  s1="#5e8f88", s2="#774d78", neutro="#e6dae7"),
-    "dark": dict(texto="#f0efec", texto2="#c3c2b7", grilla="#33332f", eje="#52514e",
-                 s1="#5e8f88", s2="#af8eb1", neutro="#4a3a4d"),
+    "light": dict(texto="#3a3536", texto2="#615a5b", grilla="#efe7e8", eje="#c9bfc1",
+                  s1="#3c6e71", s2="#b0607a", neutro="#efe7e8"),
+    "dark": dict(texto="#f6f1f1", texto2="#bdb4b5", grilla="#2d2829", eje="#4a4445",
+                 s1="#5e9497", s2="#e0a3b0", neutro="#2d2829"),
 }
 
 
