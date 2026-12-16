@@ -25,7 +25,7 @@ Trabajo Final de Grado en Economía · Universidad Nacional de Asunción · 2026
   a Shield?*, traducido de Stata a **Python y R**.
 - **Réplica exacta:** con el código original, las Tablas 3 a 7 del paper salen idénticas.
 - **3 correcciones** al código original, opcionales y documentadas.
-- **Aplicación a Paraguay:** el mismo modelo de gravedad, estimado solo para
+- **Aplicación a Paraguay:** un modelo de datos de panel con efectos fijos, estimado solo para
   las exportaciones paraguayas, con **25 pruebas y diagnósticos**, cada uno
   [justificado](docs/robustez.md).
 
